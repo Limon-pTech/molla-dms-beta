@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>New Order - Architect DMS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e4e2e5",
+                        "tertiary-container": "#6cb4f1",
+                        "outline": "#7b7a7d",
+                        "on-secondary-fixed-variant": "#4e5c71",
+                        "on-tertiary-container": "#00314f",
+                        "inverse-surface": "#0e0e0f",
+                        "on-tertiary-fixed": "#001627",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#fff7f6",
+                        "primary-dim": "#485367",
+                        "on-background": "#323235",
+                        "primary-container": "#d8e3fb",
+                        "outline-variant": "#b3b1b4",
+                        "primary-fixed-dim": "#cad5ed",
+                        "surface-container-low": "#f6f3f4",
+                        "tertiary-dim": "#005787",
+                        "secondary": "#526075",
+                        "tertiary": "#00649a",
+                        "surface-container": "#f0edef",
+                        "secondary-container": "#d5e3fd",
+                        "on-tertiary": "#f6f9ff",
+                        "surface-tint": "#545f73",
+                        "secondary-fixed-dim": "#c7d5ee",
+                        "error": "#9f403d",
+                        "on-secondary": "#f8f8ff",
+                        "on-tertiary-fixed-variant": "#003a5d",
+                        "on-surface": "#323235",
+                        "primary-fixed": "#d8e3fb",
+                        "on-error-container": "#752121",
+                        "error-container": "#fe8983",
+                        "tertiary-fixed": "#6cb4f1",
+                        "on-primary-fixed": "#354053",
+                        "on-secondary-container": "#455367",
+                        "on-secondary-fixed": "#324054",
+                        "surface-bright": "#fcf8f9",
+                        "surface-variant": "#e4e2e5",
+                        "secondary-fixed": "#d5e3fd",
+                        "inverse-on-surface": "#9e9c9d",
+                        "surface-container-high": "#eae7ea",
+                        "inverse-primary": "#dae6fe",
+                        "error-dim": "#4e0309",
+                        "background": "#fcf8f9",
+                        "on-primary-container": "#475266",
+                        "surface-dim": "#dbd9dd",
+                        "tertiary-fixed-dim": "#5ea7e2",
+                        "on-primary": "#f6f7ff",
+                        "secondary-dim": "#465469",
+                        "on-primary-fixed-variant": "#515c70",
+                        "primary": "#545f73",
+                        "on-surface-variant": "#5f5f61",
+                        "surface": "#fcf8f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Professional male car dealership manager in a clean white shirt smiling in a modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB33iRxHjPSNvUHycfWS9ZFPZ8EzvO0_Jz6-pkYU1GLT4mJWldNj__6qixY4L5wwsuiwKAsE55fUp6vS3plEUxa0Oh7uOy18QRi6GAj5ZY6zRTukLZzs0XZBy0f326RSdQOW2YWq3lSexhyAWmvbpzCohnJ_vxlU3OVpstWab8nO3zhMmZC9pP2Y4RYxNPBYpRLF-4UNocJHIeMy7VnVIGynXvLOACXcuOhW1daktfswGCCj-UBbogduABG0G_tiJrteXqyWgBR0w"/>
+</div>
+<span class="font-headline font-bold text-lg tracking-tight text-slate-800">Architect DMS</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full text-slate-500 hover:bg-slate-200/50 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-4 max-w-lg mx-auto">
+<div class="mb-8">
+<h1 class="font-headline text-3xl font-extrabold tracking-tighter text-on-surface mb-1">Create New Order</h1>
+<p class="text-on-surface-variant font-medium text-sm">DRAFT #ORD-8829</p>
+</div>
+<div class="space-y-6">
+<!-- Section 1: Customer Selection -->
+<section class="space-y-3">
+<div class="flex items-center justify-between">
+<h2 class="font-label text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">1. Customer Details</h2>
+<span class="text-[11px] font-semibold text-tertiary">CHANGE</span>
+</div>
+<div class="relative">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-lg" data-icon="search">search</span>
+</div>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-low border-none rounded-xl text-sm focus:ring-2 focus:ring-primary/15 focus:bg-surface-container-lowest transition-all placeholder:text-outline" placeholder="Search customer name or ID..." type="text"/>
+</div>
+<!-- Selected Customer Card (Mockup after selection) -->
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center gap-4">
+<div class="w-12 h-12 bg-primary-fixed-dim rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Precision Logistics Ltd.</p>
+<p class="text-xs text-on-surface-variant">ID: 44920 • Tier 1 Partner</p>
+</div>
+<div class="ml-auto">
+<span class="material-symbols-outlined text-outline-variant" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+</section>
+<!-- Section 2: Product Addition -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<h2 class="font-label text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">2. Add Inventory</h2>
+<span class="text-[11px] font-semibold text-tertiary">SCAN VIN</span>
+</div>
+<!-- Product List (Asymmetric Grid/Editorial feel) -->
+<div class="space-y-3">
+<!-- Product Item 1 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl flex gap-4">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Close up of a high-performance alloy car wheel rim with professional studio lighting on a grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYnG_4H5kI1eg1nKdqCvtLO4ChlDEuzIfC9XxfTwbl2WeHOU92JCyP10eW-0zve2VZftwXNLb6cJjdvsFUCXejKGF02PGTKKUkXsyyeB2wG8CBog3BzHwVvx7BrZDP5f7Eb5XfxmEHVkDXlPY6lRfiotS8FYGVf1WSWMJPDZG1sF-TNsVe9LB_hB16yxeLAWcBn6yL_tV8JU64Sax04STOw3pVF_-ewhFyf7NeoJrCSffGBknAmy5QG8dKsBfoHasLQFO5OSJ9PQ4"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-1">
+<div>
+<h3 class="font-bold text-on-surface leading-tight">Forged Alloy Wheel V2</h3>
+<p class="text-xs text-on-surface-variant">SKU: WH-902-LG</p>
+</div>
+<div class="flex items-center justify-between">
+<p class="font-headline font-bold text-tertiary">$499.00</p>
+<div class="flex items-center bg-surface-container-low rounded-full px-2 py-1 gap-3">
+<button class="w-6 h-6 flex items-center justify-center rounded-full bg-white text-on-surface active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+</button>
+<span class="text-xs font-bold w-4 text-center">4</span>
+<button class="w-6 h-6 flex items-center justify-center rounded-full bg-primary text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product Item 2 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl flex gap-4">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Modern high-tech diagnostic tool for automotive engine analysis with digital display and sensor cables" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg6VOVUB3Yrewpmiz2Uk4h-ANXI7qxcnyvwaBVuBmk6L2abslFvzhyFsNOB3ZRtaCDg62c72RsTdDXK5ykYyFjesuNPkpNfxVE8q9RhYTQ_b_cm7gzw50cfXNAFCTJk4inx5Xn2_iopr78PcD4Zbes-RgxOXvCBqT2Rpu-F2gZHjb1a3Thx_CgAoVomYrgKqAZ46qo5LMXHKHT7P8zVer6TGlKmiXX7CbA97HZ-IsGKMHA3NdKpe-8xXw--caSQb3vtuTs7kOC79U"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-1">
+<div>
+<h3 class="font-bold text-on-surface leading-tight">Diagnostic Module X1</h3>
+<p class="text-xs text-on-surface-variant">SKU: DX-112-SYS</p>
+</div>
+<div class="flex items-center justify-between">
+<p class="font-headline font-bold text-tertiary">$1,250.00</p>
+<div class="flex items-center bg-surface-container-low rounded-full px-2 py-1 gap-3">
+<button class="w-6 h-6 flex items-center justify-center rounded-full bg-white text-on-surface active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+</button>
+<span class="text-xs font-bold w-4 text-center">1</span>
+<button class="w-6 h-6 flex items-center justify-center rounded-full bg-primary text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<button class="w-full py-4 bg-surface-container-low text-primary font-bold text-sm rounded-xl flex items-center justify-center gap-2 border border-outline-variant/10">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+                    Add Another Item
+                </button>
+</section>
+<!-- Section 3: Order Summary -->
+<section class="space-y-4">
+<h2 class="font-label text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">3. Order Summary</h2>
+<div class="bg-surface-container-low p-6 rounded-2xl space-y-4">
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Subtotal (5 items)</span>
+<span class="font-medium text-on-surface">$3,246.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Logistics &amp; Handling</span>
+<span class="font-medium text-on-surface">$145.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Estimated Tax (8%)</span>
+<span class="font-medium text-on-surface">$271.28</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/20 flex justify-between items-end">
+<div>
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">Grand Total</p>
+<p class="font-headline text-3xl font-extrabold text-tertiary">$3,662.28</p>
+</div>
+<div class="bg-tertiary-container/20 text-on-tertiary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter">
+                            Awaiting Approval
+                        </div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Bottom Actions & Navigation (Integrated UX) -->
+<div class="fixed bottom-0 left-0 w-full z-50">
+<!-- Floating Primary Action -->
+<div class="px-4 pb-4">
+<button class="w-full py-5 bg-gradient-to-r from-primary to-primary-container text-white font-headline font-bold text-lg rounded-2xl shadow-xl shadow-primary/20 active:scale-[0.98] transition-transform flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                Place Order
+            </button>
+</div>
+<!-- BottomNavBar (from Shared Components JSON) -->
+<nav class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-2xl fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 rounded-t-3xl border-t border-slate-200/20 shadow-[0_-4px_24px_rgba(50,50,53,0.06)]">
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-blue-600 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-blue-600 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Customers</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-blue-800 dark:text-blue-200 rounded-2xl px-5 py-2 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-blue-600 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Deliveries</span>
+</a>
+</nav>
+</div>
+</body></html>

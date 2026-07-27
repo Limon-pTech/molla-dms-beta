@@ -1,0 +1,22 @@
+{
+  "name": "dms-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API for DMS Flutter app — Bun + PostgreSQL on the server only.",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --watch index.ts"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "@types/pg": "^8.11.0"
+  }
+}
